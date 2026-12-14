@@ -165,6 +165,10 @@ The validation checks for:
 - **Hardcoded English loanwords** — navigation labels or UI text that use English words instead of native equivalents
 - **Mixed-language corruption** — sentences combining target-language text with English fragments
 
+## Consolidated Skill
+
+A single installable skill package is available at [skills/globalization-agent/SKILL.md](./skills/globalization-agent/SKILL.md). It combines authentication, crawling, translation/layout validation rules, JSON reporting, and Playwright test export while keeping runtime logic in [scripts/run-audit.js](./skills/globalization-agent/scripts/run-audit.js).
+
 ---
 
 ## Adding a New Language

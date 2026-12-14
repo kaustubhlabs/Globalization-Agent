@@ -6,7 +6,8 @@
   "scripts": {
     "setup-agent": "npm install && npx playwright install --with-deps",
     "run-agent": "ts-node src/index.ts",
-    "start-ui": "ts-node src/server.ts"
+    "start-ui": "ts-node src/server.ts",
+    "run-globalization-audit": "node skills/globalization-agent/scripts/run-audit.js"
   },
   "dependencies": {
     "playwright": "^1.49.0",
